@@ -1,0 +1,58 @@
+/* Quiz Card Style - Holds all quiz elements */
+.quiz-card {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    background: #fff;
+}
+
+.quiz-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.options-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.option-label {
+    display: block;
+    padding: 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.option-label:hover {
+    background-color: #f8f9fa;
+    border-color: #007bff;
+}
+
+.option-label.selected {
+    background-color: #e7f3ff;
+    border-color: #007bff;
+}
+
+#submit-btn, #next-btn {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: #fff;
+    border: 2px solid #3693f7;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.hidden { display: none !important; }
+.warning { color: red; font-weight: bold; }
+.correct { color: #00bc2c; font-weight: bold; }
+.incorrect { color: #f9152c; font-weight: bold; }
